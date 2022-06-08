@@ -91,6 +91,32 @@ MapMint includes several free software in a complete and coherent web mapping pl
 
 ***
 
+# Slides
+> ## To be added
+
+***
+# Final Report
+> ## To be added
+
+***
+# Weekly Report
+> ## To be added
+
+
+***
+
+# Community Bonding Period Checklist
+- [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
+- [] Set up the development environment.
+- [] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Study GSoC students guide and the OSGeo recommendations for students.
+- [] Introduce myself and my project on OSGeo's SOC mailing list and the ZOO-Project's Slack.
+- [] Study the code-base for the QGIS processing framework.
+- [x] Create a public repository [GSOC-Mapmint](https://github.com/bhupendra1324/mapmint) where all my works are reflected in the GSoC period.
+
+
 
 
 
