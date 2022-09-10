@@ -28,5 +28,51 @@
 ***
 
 # Week 5
-1. his week I mainly worked on the design aspect of a new template added in MapMint for 3D visualization using Cesium.
+1. This week I mainly worked on the design aspect of a new template added in MapMint for 3D visualization using Cesium.
 2. Most work has been done as the design is synchronous with other modules.
+
+***
+# Week 6
+1. I have added a field to enter a custom token and corresponding cesium ion  resource id for rendering. [1]
+2. I have also added validations and error alerts if a user enters the wrong resource id or access tokens.
+[1] [MapMint](https://github.com/bhupendra1324/localmapmint)
+
+***
+# Week 7
+1. This week I worked on debugging the lagging issue of Cesium render on MapMint. I optimized the MapMint  side code, however, this lag is mainly because of async rendering. I installed MapMint on another machine just to check whether it is related to my first machine or not. Moreover, in the second machine also the render was lagging a bit.
+2. I had also gone through the Cesium Ion documentation to explore the possibility of creating the data conversion pipeline through MapMint itself. Other benefits would be to see all assets available, addition, deletion etc. (I still have to figure out how it can be added to MapMint, I might need some help in this regard.) 
+[MapMint](https://github.com/bhupendra1324/localmapmint)
+
+***
+
+# Week 8
+1. This week I worked on node.js based service to use the Cesium ion REST API to fetch the assets added to cesium.
+2. I have also added a function to upload any local asset directly to cesium ion without uploading it on Cesium ion application. I have also implemented a function to track the upload process and tiling process of resources.
+[MapMint-Node](https://github.com/bhupendra1324/nodejsGSoC)
+
+***
+# Week 9
+1. This week I worked on express/node.js based service to expose api routes to fetch data from Cesium ion and upload any resources to it.
+[MapMint-Node](https://github.com/bhupendra1324/nodejsGSoC)
+
+***
+# Week 10
+1. This week I have started working on the UI component to fetch and visualize data received from node service api routes, I have worked on showing all assets through node.js service, however, due to exams and submission in my university, I was unable to complete the task. I’ll try to finish the task in the coming week asap.
+[MapMint-Node](https://github.com/bhupendra1324/nodejsGSoC)
+
+***
+# Week 11
+1. This week I started working on the UI for node js based application example.
+2. Developing the UI using HTML, CSS and JavaScript; Worked on basic UI framework for visualizing 3D data and fetching assetIDs from node.js service.
+3. This work was also presented in FOSS4G 2022.
+[MapMint-Node](https://github.com/bhupendra1324/nodejsGSoC)
+
+***
+# Week 12
+1. I completed the UI, cesium API integration. The following application can do the following:
+  1. Shows all the assets uploaded by the user.
+  2. Upload any data type to initiate the 3D tiling process. It also shows the tiling update to the user.
+
+[MapMint-Node](https://github.com/bhupendra1324/nodejsGSoC)
+
+***
