@@ -76,3 +76,11 @@
 [MapMint-Node](https://github.com/bhupendra1324/nodejsGSoC)
 
 ***
+# Week 13
+1. Updated MapMint repository to the latest version.
+2. Added Node.js example for Node.js-Cesium Integration in the MapMint repository.
+3. Minor bugs related to upload files for local visualization are fixed.
+4. All reports (except this one) are added to the wiki of the repository. I have changed the docker-yaml file which is in the ZOO-Project root directory which needs to be added for future references. I will add a separate link to this document in the Guide to setup a local environment.
+5. Final draft of the final report.
+
+[MapMint-Node](https://github.com/bhupendra1324/nodejsGSoC)
