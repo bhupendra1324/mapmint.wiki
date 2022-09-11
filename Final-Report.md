@@ -29,4 +29,18 @@ Convert other data formats to 3D tiles from Cesium ion platform and then visuali
 Use Cesium API to upload and convert data format to 3D Tiles on the go from the user's application.
 I have added Cesium into MapMint. Users can provide their access token and the assetId provided by the Cesium ion after uploading and conversion of data to 3D Tiles. Below is the screenshot of that.
 
-> 
+> ![MapMint Dashboard](https://raw.githubusercontent.com/bhupendra1324/gsocPictures/main/MapMint-Manager.png)
+> With this I have also developed a Node.js based app which leverages the API’s provided by Cesium. 
+> ![Node-MapMint Dashboard](https://raw.githubusercontent.com/bhupendra1324/gsocPictures/main/MapMint1.jpeg)
+> ![Asset IDs](https://raw.githubusercontent.com/bhupendra1324/gsocPictures/main/xyz.jpeg)
+> Above shown are all the assetIDs defined for a particular token. The list can be populated by clicking on Load Asset.
+> ![NMdash](https://raw.githubusercontent.com/bhupendra1324/gsocPictures/main/MapMint.png)
+> On clicking the “Show Asset” button, users will be able to visualize data.
+
+***
+
+
+### Permanent Link
+> The repository containing the code from this GSoC and a wiki describing documenting the summer can be found[ here](https://github.com/bhupendra1324/mapmint).
+> The demo video can be found on below link.
+> [Demo ](https://github.com/bhupendra1324/gsocPictures/blob/main/mapmint-video.mp4)
