@@ -44,3 +44,8 @@ I have added Cesium into MapMint. Users can provide their access token and the a
 > The repository containing the code from this GSoC and a wiki describing documenting the summer can be found[ here](https://github.com/bhupendra1324/mapmint).
 > The demo video can be found on below link.
 > [Demo ](https://github.com/bhupendra1324/gsocPictures/blob/main/mapmint-video.mp4)
+
+***
+
+### Docker compose file with MapMint added Volume (just change with your directories)
+> https://raw.githubusercontent.com/bhupendra1324/gsocPictures/main/docker-compose.yml
